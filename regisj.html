@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Registration Page</title>
+    <style>
+        body {
+            background-color: #000;
+            color: #4DFFFF;
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+        .registration-container {
+            background-color: #000;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 0 20px #4DFFFF;
+            width: 350px;
+            text-align: center;
+        }
+        .registration-container h1 {
+            margin-bottom: 30px;
+        }
+        .registration-container input, .registration-container select {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            border: 1px solid #4DFFFF;
+            border-radius: 5px;
+            background-color: #000;
+            color: #4DFFFF;
+        }
+        .registration-container button {
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            background-color: #4DFFFF;
+            color: #000;
+            cursor: pointer;
+            transition: background-color 0.3s, transform 0.3s;
+        }
+        .registration-container button:hover {
+            background-color: #0c0;
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body>
+    <div class="registration-container">
+        <h1>Register</h1>
+        <form action="java.html" method="get">
+            <input type="text" placeholder="First Name" required><br>
+            <input type="text" placeholder="Last Name" required><br>
+            <input type="password" placeholder="Password" required><br>
+            <input type="password" placeholder="Confirm Password" required><br>
+            <select required>
+                <option value="" disabled selected>Select Gender</option>
+                <option value="male">Male</option>
+                <option value="female">Female</option>
+                <option value="other">Other</option>
+            </select><br>
+            <input type="email" placeholder="Email" required><br>
+            <input type="tel" placeholder="Phone Number" required><br>
+            <input type="text" placeholder="Address" required><br>
+            <button type="submit">Submit</button>
+        </form>
+    </div>
+</body>
+</html>

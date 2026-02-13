@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Interview Questions</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+            box-sizing: border-box;
+            background: #000;
+            color: #0f0;
+        }
+        .header {
+            background-color: #000;
+            color: #0f0;
+            padding: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            animation: fadeIn 1s ease-in-out;
+        }
+        .auth-buttons {
+            display: flex;
+            gap: 15px;
+        }
+        .header button, .header a {
+            padding: 10px 20px;
+            border: none;
+            cursor: pointer;
+            font-size: 1em;
+            border-radius: 5px;
+            background-color: #0f0;
+            color: #000;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+            text-decoration: none;
+            transition: background-color 0.3s, transform 0.3s;
+        }
+        .header button:hover, .header a:hover {
+            background-color: #0c0;
+            transform: scale(1.05);
+        }
+        .filter {
+            margin-left: auto;
+            padding: 10px;
+        }
+        .filter img {
+            width: 24px;
+            height: 24px;
+            vertical-align: middle;
+            margin-right: 8px;
+        }
+        .content {
+            flex: 1;
+            padding: 20px;
+            text-align: center;
+            animation: fadeInUp 1s ease-in-out;
+        }
+        .logo {
+            max-width: 200px;
+        }
+        .content h1 {
+            color: #0f0;
+            font-size: 2em;
+            margin-bottom: 20px;
+        }
+.content h2 {
+            color:white;
+}
+        .add-question {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background-color: #0f0;
+            color: #000;
+            padding: 10px;
+            border: none;
+            cursor: pointer;
+            font-size: 1em;
+            border-radius: 5px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            transition: background-color 0.3s, transform 0.3s;
+            animation: bounceIn 1s ease;
+        }
+        .add-question:hover {
+            background-color: #0c0;
+            transform: scale(1.05);
+        }
+        .container {
+            flex: 1;
+            margin: 10px;
+            padding: 20px;
+            border: 1px solid #0f0;
+            border-radius: 5px;
+            text-align: left;
+            transition: background-color 0.3s, transform 0.3s, box-shadow 0.3s;
+        }
+        .container:hover {
+            background-color: #111;
+            transform: scale(1.02);
+            box-shadow: 0 0 10px #0f0;
+        }
+        .container-wrapper {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        @media (max-width: 768px) {
+            .header {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+            .auth-buttons {
+                order: 1;
+                margin-top: 10px;
+                width: 100%;
+                justify-content: center;
+            }
+            .filter {
+                order: 2;
+                width: 100%;
+                display: flex;
+                justify-content: center;
+            }
+            .container-wrapper {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+        @media (max-width: 480px) {
+            .header button, .add-question {
+                width: 100%;
+                box-sizing: border-box;
+            }
+            .container {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <div class="auth-buttons">
+            <a href="login.html">Login</a>
+            <button>Logout</button>
+        </div>
+        <div class="filter">
+            <label for="filter-options">Filter:</label>
+            <select id="filter-options">
+                <option value="year">Sort by Year</option>
+                <option value="subject">Sort by Subject</option>
+                <option value="company">Sort by Company</option>
+            </select>
+        </div>
+    </div>
+    <div class="content">
+        <h1>Welcome to the Interview Questions and Coding Questions page.</h1>
+        <div class="container-wrapper">
+            <div class="container" id="python">
+                <h2>Python</h2>
+                <p>Contains Python interview questions and coding challenges.</p>
+            </div>
+            <div class="container" id="java">
+                <h2>Java</h2>
+                <p>Contains Java interview questions and coding challenges.</p>
+            </div>
+            <div class="container" id="c">
+                <h2>C</h2>
+                <p>Contains C interview questions and coding challenges.</p>
+            </div>
+  <div class="container" id="C++">
+                <h2>C++</h2>
+                <p>Contains C++ interview questions and coding challenges.</p>
+            </div>
+        </div>
+  <div class="container" id="Quantitative Aptitude and Reasoning">
+                <h2>Quantitative Aptitude and Reasoning</h2>
+                <p>Contains Quantitative Aptitude and Reasoning interview questions and  challenges.</p>
+            </div>
+        </div>
+  
+    </div>
+    <button class="add-question">Add Your Own Question</button>
+</body>
+</html>
